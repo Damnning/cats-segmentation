@@ -1,0 +1,10 @@
+C:/Users/Danni/Desktop/cats-segmentation/data/images/val/Тойгер 20.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/val/Тойгер 29.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/val/Тойгер 7.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/val/Турецкая ангора 2.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/val/Чаузи 16.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/val/Чаузи 25.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/val/Чаузи 9.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/val/Шотландская прямоухая кошка 10.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/val/Экзотическая кошка 19.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/val/Эльф 9.jpg

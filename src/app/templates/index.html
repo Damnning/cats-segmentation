@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YOLO Lite</title>
+    <style>
+        body { font-family: sans-serif; max-width: 800px; margin: 20px auto; padding: 0 20px; color: #333; background: #fafafa; }
+        .box { background: #fff; padding: 20px; border: 1px solid #ddd; border-radius: 4px; }
+        .drop-zone { border: 2px dashed #ccc; padding: 40px; text-align: center; margin-bottom: 20px; cursor: pointer; }
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px; }
+        img, video { width: 100%; border: 1px solid #eee; }
+        button { background: #000; color: #fff; border: none; padding: 12px; width: 100%; cursor: pointer; }
+        button:disabled { background: #ccc; cursor: not-allowed; }
+        progress { width: 100%; height: 10px; margin: 10px 0; display: none; }
+        #status { font-size: 14px; margin-bottom: 5px; }
+        .hidden { display: none; }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h2>YOLO Сегментация</h2>
+
+    <div class="drop-zone" onclick="$('file-input').click()">
+        <span id="label">Выберите файл</span>
+        <input type="file" id="file-input" class="hidden" accept="image/*,video/*">
+    </div>
+
+    <div id="status"></div>
+    <progress id="p-bar" value="0" max="100"></progress>
+    <button id="btn" disabled>Обработать</button>
+
+    <div id="results" class="grid hidden">
+        <div><small>Оригинал</small><div id="orig"></div></div>
+        <div><small>Результат</small><div id="res"></div></div>
+    </div>
+</div>
+
+<script>
+    const $ = id => document.getElementById(id);
+    const input = $('file-input'), btn = $('btn'), status = $('status'), pBar = $('p-bar');
+
+    input.onchange = () => {
+        if (input.files[0]) {
+            $('label').textContent = input.files[0].name;
+            btn.disabled = false;
+        }
+    };
+
+    btn.onclick = async () => {
+        const formData = new FormData();
+        formData.append('file', input.files[0]);
+
+        btn.disabled = true;
+        pBar.style.display = 'block';
+        pBar.value = 30; // Начальный прогресс загрузки
+        status.textContent = 'Обработка данных...';
+        $('results').classList.add('hidden');
+
+        try {
+            const resp = await fetch('/upload', { method: 'POST', body: formData });
+            pBar.value = 80; // Сервер принял файл и обрабатывает
+
+            const data = await resp.json();
+
+            if (data.success) {
+                pBar.value = 100;
+                status.textContent = 'Завершено успешно';
+                show('orig', data.input_file, data.file_type);
+                show('res', data.output_file, data.file_type);
+                $('results').classList.remove('hidden');
+            } else {
+                status.textContent = 'Ошибка: ' + data.error;
+            }
+        } catch (e) {
+            status.textContent = 'Ошибка соединения с сервером';
+        } finally {
+            btn.disabled = false;
+            setTimeout(() => { pBar.style.display = 'none'; }, 2000);
+        }
+    };
+
+    function show(id, url, type) {
+        $(id).innerHTML = type === 'image' ? `<img src="${url}">` : `<video controls src="${url}"></video>`;
+    }
+</script>
+
+</body>
+</html>

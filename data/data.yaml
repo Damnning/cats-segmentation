@@ -1,0 +1,5 @@
+names:
+  0: tail
+path: .
+train: train.txt
+val: val.txt

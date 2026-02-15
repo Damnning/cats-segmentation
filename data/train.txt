@@ -1,0 +1,70 @@
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/3.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Абиссинская кошка 31.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Американский керл 34.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Бамбино 33.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Бенгальская кошка 28.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Бирманская кошка 20.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Бирманская кошка 40.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Бирманская кошка 42.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Британская длинношерстная кошка 1.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Британская короткошерстная кошка 26.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Бурманская кошка 23.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Бурманская кошка 8.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Бурмилла 11.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Бурмилла 4.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Гавана браун 36.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Гималайская кошка 4.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Девон-рекс 19.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Донской сфинкс 20.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Европейская короткошерстная кошка 5.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Европейская короткошерстная кошка 8.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Египетская мау 15.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Канадский сфинкс 42.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Корат 26.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Лаперм 24.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Меконгский бобтейл 1.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Мэнкс 13.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Невская маскарадная кошка 37.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Немецкий рекс 11.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Оцикет 1.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Оцикет 14.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Оцикет 29.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Петерболд 12.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Пиксибоб 27.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Пиксибоб 3.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Рагамаффин 19.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Рэгдолл 2.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Рэгдолл 29.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Селкирк-рекс 36.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Сиамская кошка 18.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/train/Тайская кошка 29.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/augmentations/augmentation_tail_0.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/augmentations/augmentation_tail_1.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/augmentations/augmentation_tail_10.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/augmentations/augmentation_tail_11.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/augmentations/augmentation_tail_12.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/augmentations/augmentation_tail_13.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/augmentations/augmentation_tail_14.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/augmentations/augmentation_tail_15.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/augmentations/augmentation_tail_16.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/augmentations/augmentation_tail_17.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/augmentations/augmentation_tail_18.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/augmentations/augmentation_tail_19.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/augmentations/augmentation_tail_2.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/augmentations/augmentation_tail_20.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/augmentations/augmentation_tail_21.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/augmentations/augmentation_tail_22.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/augmentations/augmentation_tail_23.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/augmentations/augmentation_tail_24.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/augmentations/augmentation_tail_25.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/augmentations/augmentation_tail_26.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/augmentations/augmentation_tail_27.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/augmentations/augmentation_tail_28.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/augmentations/augmentation_tail_29.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/augmentations/augmentation_tail_3.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/augmentations/augmentation_tail_4.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/augmentations/augmentation_tail_5.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/augmentations/augmentation_tail_6.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/augmentations/augmentation_tail_7.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/augmentations/augmentation_tail_8.jpg
+C:/Users/Danni/Desktop/cats-segmentation/data/images/augmentations/augmentation_tail_9.jpg
