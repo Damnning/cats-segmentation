@@ -92,8 +92,8 @@ cats-segmentation/
 |----------|------------------|
 | Модель | YOLOv11n-seg     |
 | Epochs | 300              |
-| Image size | 800              |
-| Batch size | 16               |
+| Image size | 640              |
+| Batch size | 8                |
 | Optimizer | Adam (lr0=0.001) |
 | Freeze layers | 11 (backbone)    |
 | Device | GPU              |
